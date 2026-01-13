@@ -1,0 +1,37 @@
+body{
+    background-color: #f0f9ff;
+}
+h1{
+    background-color: #ccfbf1;
+    text-align: center;
+    color: #0f766e;
+}
+div.tieude{
+    background-color: #e0f2fe;
+    text-align: center;
+    color: #52b2df;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+}
+th, td{
+    width: 500px;
+    padding: 20px;
+    border: 1px solid #000;
+}
+th{
+    background-color: #bae6fd;
+    color: #186085;
+}
+tr :hover{
+    background-color: #52b2df;
+}
+a:hover{
+    background-color: #52b2df;
+}
+div.ketthuc{
+    text-align: center;
+    background-color: #0f766e;
+    color: #ffffff;
+}

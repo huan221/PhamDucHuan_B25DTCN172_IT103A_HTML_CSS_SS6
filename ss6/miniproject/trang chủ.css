@@ -1,0 +1,49 @@
+body{
+    background-color: #f0f9ff;
+}
+h1{
+    background-color: #ccfbf1;
+    text-align: center;
+    color: #0f766e;
+}
+
+div.tieude{
+    background-color: #e0f2fe;
+    text-align: center;
+    color: #52b2df;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+}
+div.img{
+    text-align: center;
+}
+h2{
+    color: #155e75;
+}
+div.gioithieu{
+    background-color: white;
+}
+div.dichvu{
+    background-color: white;
+}
+div.ketthuc{
+    text-align: center;
+    background-color: #0f766e;
+    color: #ffffff;
+}
+ul li:hover{
+    color: blue;
+    background-color: #52b2df;
+
+}
+a:hover{
+    background-color: #52b2df;
+}
+
+
+
+
+
+
